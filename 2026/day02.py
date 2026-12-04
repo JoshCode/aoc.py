@@ -122,7 +122,7 @@ def main():
             ask_submit_answer(year_number, day_number, Part.PART2, out2_i)
 
 
-from enum import Enum, auto
+from enum import Enum, auto  # noqa: E402
 
 
 class Part(Enum):
